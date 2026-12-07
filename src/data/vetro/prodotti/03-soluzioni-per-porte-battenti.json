@@ -69,7 +69,8 @@
     "varianti": [
       { "codice": "Su richiesta", "finitura": "Unica" }
     ],
-    "senzaFinitura": true
+    "senzaFinitura": true,
+    "facoltativi": [60, 80]
   },
   {
     "id": 43,

@@ -174,7 +174,8 @@
     },
     "varianti": [
       { "codice": "K.0421.2.3.15", "finitura": "Nero spazzolato" }
-    ]
+    ],
+    "facoltativi": [134]
   },
   {
     "id": 75,
