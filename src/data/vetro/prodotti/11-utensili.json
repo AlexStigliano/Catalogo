@@ -308,5 +308,50 @@
       { "codice": "031091000120", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 120 }
     ],
     "senzaFinitura": true
+  },
+  {
+    "id": 141,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta diamantata Keramaster",
+    "note": [
+      "Krino art. 03118, dalla pagina krino.it/products/03118-punta-diamantata-keramaster e dalla",
+      "pagina 527 del catalogo generale Krino 2027 (sul sito non c'e' una scheda prodotto: la",
+      "scheda tecnica e' quella pagina, con la nostra filigrana). Krino ne fa 7 misure, da 5 a",
+      "14mm: teniamo 6, 8 e 10mm. Sul sito c'e' anche una variante da 100mm (0311910000) che e'",
+      "della fresa 03119 e non di questa punta.",
+      "Tutte le misure sono lunghe 56mm con codolo esagonale 9,5mm: per questo c'e' solo l'asse",
+      "del diametro, senza tasti della lunghezza.",
+      "Voti del catalogo (da 1 a 5): piastrelle 4, marmo 3, gres porcellanato 2, granito 1.",
+      "",
+      "Asse \"diametroPunta\" come le altre punte, per non creare filtri.",
+      "",
+      "Foto: quattro del sito Krino (la quinta era un doppione della prima), con la nostra",
+      "filigrana, in diagonale per prima."
+    ],
+    "descrizione": "Punta diamantata a corona continua per fare piccoli fori in piastrelle e marmo; fora anche grès porcellanato e granito, ma con una resa minore. Si usa a umido, bagnando la zona del foro, fino a un massimo di 2600 giri/min. Il codolo esagonale si monta sul trapano o sull'avvitatore. Disponibile nei diametri 6, 8 e 10mm. Prodotta da Krino.",
+    "paroleChiave": "keramaster kera master punta diamantata punte diamantate punta diamante fresa diamantata corona diamantata punta per piastrelle punta piastrella punta per marmo punta per gres punta per ceramica punta a umido punta esagonale foratura piastrella trapano avvitatore",
+    "materiale": "Corona diamantata",
+    "dimensioni": "Diametro 6, 8 o 10mm · lunghezza 56mm · codolo esagonale 9,5mm · velocità massima 2600 giri/min",
+    "fornitore": "Krino",
+    "scheda": "krino-03118-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-03118-scheda.jpg",
+    "immagini": {
+      "Unica": [
+        "prodotti/krino-03118-foto-1.jpg",
+        "prodotti/krino-03118-foto-2.jpg",
+        "prodotti/krino-03118-foto-3.jpg",
+        "prodotti/krino-03118-foto-4.jpg"
+      ]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "031180600", "finitura": "Unica", "diametroPunta": 6 },
+      { "codice": "031180800", "finitura": "Unica", "diametroPunta": 8 },
+      { "codice": "031181000", "finitura": "Unica", "diametroPunta": 10 }
+    ],
+    "senzaFinitura": true
   }
 ]
