@@ -98,5 +98,73 @@
       { "codice": "030431000", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 150 }
     ],
     "senzaFinitura": true
+  },
+  {
+    "id": 137,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta per metallo al cobalto HSS-Co 8%",
+    "note": [
+      "Krino art. 01120, dalla pagina krino.it/products/01120-punte-elicoidali-al-cobalto-8-",
+      "esecuzione-interamente-rettificata-serie-corta e dalla scheda prodotto Krino. Krino ne fa",
+      "179 misure (da 0,3 a 20mm): teniamo da 1 a 13mm ogni 0,5mm, 25 misure.",
+      "Lunghezza: nei tasti la lunghezza totale (L della scheda), come nelle altre punte; la parte",
+      "elicoidale (l) per diametro: 1/12, 1.5/18, 2/24, 2.5/30, 3/33, 3.5/39, 4/43, 4.5/47, 5/52,",
+      "5.5/57, 6/57, 6.5/63, 7/69, 7.5/69, 8/75, 8.5/75, 9/81, 9.5/81, 10/87, 10.5/87, 11/94,",
+      "11.5/94, 12/101, 12.5/101, 13/101.",
+      "",
+      "Assi \"diametroPunta\" e \"lunghezzaPunta\" come le altre punte, per non creare filtri.",
+      "",
+      "Foto: quattro del sito Krino (la quinta era un doppione della prima), con la nostra",
+      "filigrana, in diagonale per prima. Scheda: le prime due pagine con la tabella delle misure;",
+      "le altre sono confezioni assortite ed espositori e le tabelle generiche del catalogo Krino."
+    ],
+    "descrizione": "Punta elicoidale per trapano in acciaio super rapido al cobalto 8% (HSS-Co, AISI M42), interamente rettificata, serie corta DIN 338. Il cobalto e il molibdeno la rendono resistente al calore e alle sollecitazioni: è adatta all'acciaio inox, agli acciai legati e resistenti al calore e alle leghe molto tenaci, oltre a ferro e metalli in genere. Affilatura a 130° con punta autocentrante (split point), che non scivola a inizio foro; foratura consigliata fino a 5 volte il diametro, con emulsione lubrificante. Disponibile da 1 a 13mm di diametro ogni 0.5mm. Prodotta da Krino.",
+    "paroleChiave": "punta cobalto punte al cobalto hss-co hss co hssco m42 punta per metallo punta per ferro punta per acciaio punta per inox punta inox punta acciaio inox punta elicoidale punte elicoidali punta trapano foratura metallo din 338 split point rettificata",
+    "materiale": "Acciaio super rapido al cobalto 8% (HSS-Co, AISI M42)",
+    "dimensioni": "Diametro da 1 a 13mm ogni 0.5mm · lunghezza totale da 34 a 151mm secondo il diametro · gambo cilindrico · affilatura 130° split point · serie corta DIN 338",
+    "fornitore": "Krino",
+    "scheda": "krino-01120-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-01120-scheda.jpg",
+    "immagini": {
+      "Unica": [
+        "prodotti/krino-01120-foto-1.jpg",
+        "prodotti/krino-01120-foto-2.jpg",
+        "prodotti/krino-01120-foto-3.jpg",
+        "prodotti/krino-01120-foto-4.jpg"
+      ]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
+      { "chiave": "lunghezzaPunta", "etichetta": "Lunghezza", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "011200100", "finitura": "Unica", "diametroPunta": 1, "lunghezzaPunta": 34 },
+      { "codice": "011200150", "finitura": "Unica", "diametroPunta": 1.5, "lunghezzaPunta": 40 },
+      { "codice": "011200200", "finitura": "Unica", "diametroPunta": 2, "lunghezzaPunta": 49 },
+      { "codice": "011200250", "finitura": "Unica", "diametroPunta": 2.5, "lunghezzaPunta": 57 },
+      { "codice": "011200300", "finitura": "Unica", "diametroPunta": 3, "lunghezzaPunta": 61 },
+      { "codice": "011200350", "finitura": "Unica", "diametroPunta": 3.5, "lunghezzaPunta": 70 },
+      { "codice": "011200400", "finitura": "Unica", "diametroPunta": 4, "lunghezzaPunta": 75 },
+      { "codice": "011200450", "finitura": "Unica", "diametroPunta": 4.5, "lunghezzaPunta": 80 },
+      { "codice": "011200500", "finitura": "Unica", "diametroPunta": 5, "lunghezzaPunta": 86 },
+      { "codice": "011200550", "finitura": "Unica", "diametroPunta": 5.5, "lunghezzaPunta": 93 },
+      { "codice": "011200600", "finitura": "Unica", "diametroPunta": 6, "lunghezzaPunta": 93 },
+      { "codice": "011200650", "finitura": "Unica", "diametroPunta": 6.5, "lunghezzaPunta": 101 },
+      { "codice": "011200700", "finitura": "Unica", "diametroPunta": 7, "lunghezzaPunta": 109 },
+      { "codice": "011200750", "finitura": "Unica", "diametroPunta": 7.5, "lunghezzaPunta": 109 },
+      { "codice": "011200800", "finitura": "Unica", "diametroPunta": 8, "lunghezzaPunta": 117 },
+      { "codice": "011200850", "finitura": "Unica", "diametroPunta": 8.5, "lunghezzaPunta": 117 },
+      { "codice": "011200900", "finitura": "Unica", "diametroPunta": 9, "lunghezzaPunta": 125 },
+      { "codice": "011200950", "finitura": "Unica", "diametroPunta": 9.5, "lunghezzaPunta": 125 },
+      { "codice": "011201000", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 133 },
+      { "codice": "011201050", "finitura": "Unica", "diametroPunta": 10.5, "lunghezzaPunta": 133 },
+      { "codice": "011201100", "finitura": "Unica", "diametroPunta": 11, "lunghezzaPunta": 142 },
+      { "codice": "011201150", "finitura": "Unica", "diametroPunta": 11.5, "lunghezzaPunta": 142 },
+      { "codice": "011201200", "finitura": "Unica", "diametroPunta": 12, "lunghezzaPunta": 151 },
+      { "codice": "011201250", "finitura": "Unica", "diametroPunta": 12.5, "lunghezzaPunta": 151 },
+      { "codice": "011201300", "finitura": "Unica", "diametroPunta": 13, "lunghezzaPunta": 151 }
+    ],
+    "senzaFinitura": true
   }
 ]
