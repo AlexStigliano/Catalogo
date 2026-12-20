@@ -166,5 +166,56 @@
       { "codice": "011201300", "finitura": "Unica", "diametroPunta": 13, "lunghezzaPunta": 151 }
     ],
     "senzaFinitura": true
+  },
+  {
+    "id": 138,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta per calcestruzzo MAX4",
+    "note": [
+      "Krino art. 03072, dalla pagina krino.it/products/03072-punta-per-calcestruzzo-max4 e dalla",
+      "pagina 482 del catalogo generale Krino 2027 (sul sito non c'e' una scheda prodotto: la",
+      "scheda tecnica e' quella pagina, con la nostra filigrana). Krino ne fa 14 misure, da 4 a",
+      "16mm: teniamo 4, 5, 6, 7, 8, 9, 10, 12, 14 e 16mm.",
+      "Lunghezza: nei tasti la lunghezza totale (L), come nelle altre punte. Parte elicoidale (l)",
+      "e gambo (d) per diametro: 4/40/3.8, 5/40/4.8, 6/57/5.4, 7/55/6.3, 8/70/7, 9/70/8,",
+      "10/70/8.5, 12/90/10, 14/90/10, 16/90/10.",
+      "",
+      "Assi \"diametroPunta\" e \"lunghezzaPunta\" come le altre punte, per non creare filtri.",
+      "",
+      "Foto: le quattro del sito Krino, con la nostra filigrana, in diagonale per prima."
+    ],
+    "descrizione": "Punta da trapano a percussione per forare calcestruzzo, anche armato, muri, mattoni, granito e pietra. La testa è una placchetta in metallo duro in un solo pezzo, con 4 taglienti, che resiste alla forte percussione e fa un foro perfettamente tondo; le 4 eliche con scarico a \"L\" portano fuori la polvere in fretta. Secondo Krino rende il 30% in più di una comune punta a 2 taglienti. Gambo cilindrico, si monta nel mandrino del trapano. Disponibile da 4 a 16mm di diametro. Prodotta da Krino.",
+    "paroleChiave": "max4 max 4 punta per calcestruzzo punta calcestruzzo punta cemento punta per muro punta muro punta per mattoni punta pietra punta granito punta 4 taglienti quattro taglienti punta widia punta rotobattente punta a percussione punta edilizia foratura muro tassello trapano",
+    "materiale": "Testa in metallo duro",
+    "dimensioni": "Diametro da 4 a 16mm · lunghezza totale da 75 a 150mm, parte elicoidale da 40 a 90mm secondo il diametro · gambo cilindrico · testa a 4 taglienti",
+    "fornitore": "Krino",
+    "scheda": "krino-03072-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-03072-scheda.jpg",
+    "immagini": {
+      "Unica": [
+        "prodotti/krino-03072-foto-1.jpg",
+        "prodotti/krino-03072-foto-2.jpg",
+        "prodotti/krino-03072-foto-3.jpg",
+        "prodotti/krino-03072-foto-4.jpg"
+      ]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
+      { "chiave": "lunghezzaPunta", "etichetta": "Lunghezza", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "030720400", "finitura": "Unica", "diametroPunta": 4, "lunghezzaPunta": 75 },
+      { "codice": "030720500", "finitura": "Unica", "diametroPunta": 5, "lunghezzaPunta": 85 },
+      { "codice": "030720600", "finitura": "Unica", "diametroPunta": 6, "lunghezzaPunta": 100 },
+      { "codice": "030720700", "finitura": "Unica", "diametroPunta": 7, "lunghezzaPunta": 100 },
+      { "codice": "030720800", "finitura": "Unica", "diametroPunta": 8, "lunghezzaPunta": 120 },
+      { "codice": "030720900", "finitura": "Unica", "diametroPunta": 9, "lunghezzaPunta": 120 },
+      { "codice": "030721000", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 120 },
+      { "codice": "030721200", "finitura": "Unica", "diametroPunta": 12, "lunghezzaPunta": 150 },
+      { "codice": "030721400", "finitura": "Unica", "diametroPunta": 14, "lunghezzaPunta": 150 },
+      { "codice": "030721600", "finitura": "Unica", "diametroPunta": 16, "lunghezzaPunta": 150 }
+    ],
+    "senzaFinitura": true
   }
 ]
