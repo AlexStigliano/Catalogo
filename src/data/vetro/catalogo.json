@@ -8,8 +8,9 @@
     { "id": "06", "nome": "Soluzioni per cabine doccia" },
     { "id": "07", "nome": "Soluzioni per vetrine" },
     { "id": "08", "nome": "Complementi d'arredo" },
-    { "id": "09", "nome": "Sistemi di fissaggio" },
-    { "id": "10", "nome": "Accessori e utensili" }
+    { "id": "09", "nome": "Minuteria" },
+    { "id": "10", "nome": "Sistemi di fissaggio" },
+    { "id": "11", "nome": "Utensili" }
   ],
   "sottocategorie": {
     "01": [
@@ -38,7 +39,7 @@
     "08": [
       { "id": "reggimensola", "nome": "Reggimensola" }
     ],
-    "09": [
+    "10": [
       { "id": "siliconi-sigillanti", "nome": "Siliconi e sigillanti" },
       { "id": "tasselli", "nome": "Tasselli" },
       { "id": "nastri-biadesivi", "nome": "Nastri biadesivi" }

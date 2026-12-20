@@ -52,7 +52,7 @@ La guida completa, con tutti i campi, è in
    `src/assets/vetro/prodotti/`. Se c'è una scheda tecnica, il PDF va in
    `src/assets/vetro/` e la sua anteprima (JPG) in `src/assets/vetro/schede/`.
 2. Apri il file della categoria in `src/data/vetro/prodotti/` (per esempio
-   `09-sistemi-di-fissaggio.json`) e aggiungi il prodotto nel punto in cui
+   `10-sistemi-di-fissaggio.json`) e aggiungi il prodotto nel punto in cui
    deve comparire: l'ordine nel file è l'ordine nel catalogo.
 3. Dagli un `id` nuovo, mai usato: il più alto esistente più uno. L'id
    finisce negli indirizzi e nei preferiti dei clienti, quindi non si

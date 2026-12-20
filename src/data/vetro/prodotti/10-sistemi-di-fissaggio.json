@@ -1,7 +1,7 @@
 [
   {
     "id": 89,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Silicone acetico",
     "note": [
@@ -53,7 +53,7 @@
   },
   {
     "id": 90,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Silicone neutro",
     "note": [
@@ -146,7 +146,7 @@
   },
   {
     "id": 92,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Silicone neutro per specchi",
     "note": [
@@ -196,7 +196,7 @@
   },
   {
     "id": 91,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Sigillante acrilico",
     "note": [
@@ -242,7 +242,7 @@
   },
   {
     "id": 93,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Sigillante adesivo strutturale",
     "note": [
@@ -298,7 +298,7 @@
   },
   {
     "id": 94,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Sigillante adesivo strutturale rapido",
     "note": [
@@ -348,7 +348,7 @@
   },
   {
     "id": 95,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Sigillante adesivo cristallino",
     "note": [
@@ -398,7 +398,7 @@
   },
   {
     "id": 96,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Adesivo e sigillante universale",
     "note": [
@@ -449,7 +449,7 @@
   },
   {
     "id": 97,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "siliconi-sigillanti",
     "nome": "Ancorante chimico ibrido",
     "note": [
@@ -507,7 +507,7 @@
   },
   {
     "id": 108,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "nastri-biadesivi",
     "nome": "Nastro biadesivo per specchi",
     "note": [
@@ -569,7 +569,7 @@
   },
   {
     "id": 109,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "nastri-biadesivi",
     "nome": "Nastro biadesivo universale",
     "note": [
@@ -624,7 +624,7 @@
   },
   {
     "id": 98,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello bimateriale Duopower",
     "note": [
@@ -679,7 +679,7 @@
   },
   {
     "id": 99,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello bimateriale Duopower con vite",
     "note": [
@@ -735,7 +735,7 @@
   },
   {
     "id": 100,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello prolungato bimateriale Duoxpand T",
     "note": [
@@ -792,7 +792,7 @@
   },
   {
     "id": 101,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello prolungato bimateriale Duoxpand FUS",
     "note": [
@@ -848,7 +848,7 @@
   },
   {
     "id": 102,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Fissaggio basculante Duotec con vite",
     "note": [
@@ -897,7 +897,7 @@
   },
   {
     "id": 103,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello autoforante per cartongesso Duoblade con viti",
     "note": [
@@ -947,7 +947,7 @@
   },
   {
     "id": 104,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello multiuso GL Nylon",
     "note": [
@@ -1010,7 +1010,7 @@
   },
   {
     "id": 107,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello prolungato GX-L Nylon",
     "note": [
@@ -1071,7 +1071,7 @@
   },
   {
     "id": 105,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello con gancio Casa Nylon",
     "note": [
@@ -1126,7 +1126,7 @@
   },
   {
     "id": 106,
-    "categoria": "09",
+    "categoria": "10",
     "sottocategoria": "tasselli",
     "nome": "Tassello con vite Casa Nylon",
     "note": [
