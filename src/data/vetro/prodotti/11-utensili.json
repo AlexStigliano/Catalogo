@@ -1,0 +1,50 @@
+[
+  {
+    "id": 135,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta per vetro e ceramica",
+    "note": [
+      "Krino art. 03140, dalla pagina krino.it/products/03140-punta-per-vetro-e-ceramica",
+      "e dalla scheda prodotto Krino. Teniamo 3, 4, 5, 6, 7, 8, 9, 10 e 12mm, cioe' tutte",
+      "le misure della scheda (il 6,5mm del sito non c'e' nella scheda e non lo teniamo).",
+      "Gambo (d) e lunghezza (L) per diametro: 3/3/58, 4/3/58, 5/4/58, 6/5/58, 7/5/78,",
+      "8/6/78, 9/6/98, 10/7/98, 12/8/98. HRA 90 e' la durezza dichiarata della punta.",
+      "",
+      "I clienti la chiamano anche \"punta a lancia\": e' nelle parole chiave, con le",
+      "varianti piu' comuni, cosi' la ricerca la trova.",
+      "",
+      "La misura sta nell'asse \"diametroPunta\" e non in \"diametro\", per non creare un",
+      "filtro Diametro negli Utensili senza che il cliente lo abbia deciso.",
+      "",
+      "Foto: la punta dalla prima pagina della scheda Krino (il sito non e'",
+      "raggiungibile), messa in diagonale su bianco. Scheda: solo la prima pagina, le",
+      "altre sono tabelle generiche del catalogo Krino."
+    ],
+    "descrizione": "Punta a lancia per forare vetro e piastrelle in ceramica senza crepe né rotture, grazie alla geometria della testa e alla durezza della punta (HRA 90). Si monta sul trapano elettrico e lavora a sola rotazione, mai a percussione: si usa alla velocità più bassa possibile, raffreddando con acqua o trementina, e nei vetri più duri va riaffilata spesso. Disponibile da 3 a 12mm di diametro. Prodotta da Krino.",
+    "paroleChiave": "punta a lancia punte a lancia punta lancia lanceolata punta a freccia punta per vetro punta per piastrelle punta gres widia foratura vetro piastrella trapano",
+    "materiale": "Metallo duro",
+    "dimensioni": "Diametro da 3 a 12mm · gambo da 3 a 8mm · lunghezza 58, 78 o 98mm secondo il diametro · durezza HRA 90",
+    "fornitore": "Krino",
+    "scheda": "krino-03140-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-03140-scheda.jpg",
+    "immagini": {
+      "Unica": ["prodotti/krino-03140-punta.jpg"]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "031400300", "finitura": "Unica", "diametroPunta": 3 },
+      { "codice": "031400400", "finitura": "Unica", "diametroPunta": 4 },
+      { "codice": "031400500", "finitura": "Unica", "diametroPunta": 5 },
+      { "codice": "031400600", "finitura": "Unica", "diametroPunta": 6 },
+      { "codice": "031400700", "finitura": "Unica", "diametroPunta": 7 },
+      { "codice": "031400800", "finitura": "Unica", "diametroPunta": 8 },
+      { "codice": "031400900", "finitura": "Unica", "diametroPunta": 9 },
+      { "codice": "031401000", "finitura": "Unica", "diametroPunta": 10 },
+      { "codice": "031401200", "finitura": "Unica", "diametroPunta": 12 }
+    ],
+    "senzaFinitura": true
+  }
+]
