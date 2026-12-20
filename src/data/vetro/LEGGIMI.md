@@ -45,7 +45,7 @@ Un prodotto minimo:
 ```json
 {
   "id": 119,
-  "categoria": "09",
+  "categoria": "10",
   "sottocategoria": "tasselli",
   "nome": "Nome del prodotto",
   "descrizione": "Testo della pagina prodotto.",
@@ -76,7 +76,7 @@ scritto male, che l'interfaccia ignorerebbe senza dire niente.
 | Campo | Cosa contiene |
 |---|---|
 | `id` | Numero unico del prodotto. Vedi sopra: non si cambia. |
-| `categoria` | Id della categoria (`"01"`...`"10"`), come in `catalogo.json`. Il prodotto va nel file di quella categoria. |
+| `categoria` | Id della categoria (`"01"`...`"11"`), come in `catalogo.json`. Il prodotto va nel file di quella categoria. |
 | `sottocategoria` | Id della sottocategoria. Nelle categorie con le tab deve essere una delle tab (vedi `sottocategorie` più sotto). |
 | `nome` | Nome del prodotto. |
 | `note` | Appunti per chi modifica i dati, una riga per elemento (`""` fa una riga vuota). **Non finiscono sul sito**: la build li toglie. |
@@ -126,7 +126,8 @@ Sono ammessi, ma il controllo li segnala come avviso.
 
 ## catalogo.json
 
-- **`categorie`**: le dieci categorie, nell'ordine dell'indice. Quelle
+- **`categorie`**: le categorie, nell'ordine dell'indice; l'id è anche il
+  numero mostrato (01, 02...) e il prefisso del file dei prodotti. Quelle
   senza prodotti mostrano "in preparazione".
 - **`sottocategorie`**: le tab di ogni categoria, nell'ordine in cui
   compaiono. Le categorie che non sono qui non hanno tab.

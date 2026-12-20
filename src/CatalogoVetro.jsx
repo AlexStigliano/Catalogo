@@ -201,7 +201,19 @@ function parseHash() {
   const mp = h.match(/^prodotto\/(\d+)$/);
   if (mp) return { view: 'prodotto', id: Number(mp[1]) };
   const m = h.match(/^cat\/(\d{2})(?:\/([a-z-]+))?$/);
-  if (m && CATEGORIE_VETRO.some(c => c.id === m[1])) return { view: 'categoria', cat: m[1], sub: m[2] || null };
+  if (m && CATEGORIE_VETRO.some(c => c.id === m[1])) {
+    // Link vecchio a una sottocategoria passata a un'altra categoria (es.
+    // #/cat/09/tasselli da quando Sistemi di fissaggio e' la 10): porta alla
+    // categoria che ha quella tab, e corregge l'indirizzo.
+    const tab = m[2] && !(SOTTOCATEGORIE_PER_CATEGORIA[m[1]] || []).some(s => s.id === m[2])
+      && Object.keys(SOTTOCATEGORIE_PER_CATEGORIA).find(k => SOTTOCATEGORIE_PER_CATEGORIA[k].some(s => s.id === m[2]));
+    if (tab) {
+      const resto = window.location.hash.split('?')[1];
+      window.history.replaceState(window.history.state, '', `#/cat/${tab}/${m[2]}` + (resto ? '?' + resto : ''));
+      return { view: 'categoria', cat: tab, sub: m[2] };
+    }
+    return { view: 'categoria', cat: m[1], sub: m[2] || null };
+  }
   return { view: 'cover' };
 }
 const leggiQuery = () => new URLSearchParams(window.location.hash.split('?')[1] || '');
