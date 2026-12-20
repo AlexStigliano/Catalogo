@@ -137,8 +137,12 @@ console.log(`Catalogo Vetro: ${prodotti.length} prodotti in ${catalogo.categorie
     await vai(`${VETRO}#/prodotto/${conScheda.id}`);
     await p.click('.pdp-docs button.scheda');
     await p.waitForSelector('.sheet-pagine img');
-    await p.waitForLoadState('networkidle');
-    verifica(await p.$eval('.sheet-pagine img', i => i.complete && i.naturalWidth > 0), `visore scheda tecnica (#${conScheda.id}): l'anteprima si vede`);
+    // aspetta che l'immagine sia caricata davvero: networkidle a volte arriva prima
+    const vista = await p.waitForFunction(() => {
+      const i = document.querySelector('.sheet-pagine img');
+      return i && i.complete && i.naturalWidth > 0;
+    }, null, { timeout: 10000 }).then(() => true, () => false);
+    verifica(vista, `visore scheda tecnica (#${conScheda.id}): l'anteprima si vede`);
     verifica(await p.locator('.sheet-dl[href$=".pdf"]').count() === 1, 'visore scheda tecnica: c\'e\' il link al PDF');
     await p.keyboard.press('Escape');
     await p.waitForTimeout(200);
