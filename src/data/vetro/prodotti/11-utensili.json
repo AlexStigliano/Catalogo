@@ -267,5 +267,46 @@
       { "codice": "031694502000", "finitura": "Unica", "diametroPunta": 20, "lunghezzaPunta": 450 }
     ],
     "senzaFinitura": true
+  },
+  {
+    "id": 140,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta per muro Explosion",
+    "note": [
+      "Krino art. 03109, dalla pagina krino.it/products/03109-punta-muro-explosion e dalle pagine",
+      "480 e 481 del catalogo generale Krino 2027 (sul sito non c'e' una scheda prodotto: la scheda",
+      "tecnica sono quelle due pagine, con la nostra filigrana). Krino ne fa 17 misure: teniamo",
+      "6x100, 8x120 e 10x120 (diametro x lunghezza totale).",
+      "",
+      "Assi \"diametroPunta\" e \"lunghezzaPunta\" come le altre punte, per non creare filtri.",
+      "",
+      "Foto: le quattro del sito Krino, con la nostra filigrana, in diagonale per prima."
+    ],
+    "descrizione": "Punta da trapano a percussione per forare calcestruzzo, muri, granito e pietre naturali, pensata per l'uso intensivo. La placchetta in carburo di tungsteno ha un'affilatura semi-positiva che, secondo Krino, fora fino al 50% più veloce di una punta da muro tradizionale; l'elica, progettata nel laboratorio Krino, porta fuori la polvere in fretta e riduce l'attrito. Il gambo ha 3 piani che fanno presa sulle griffe del mandrino e non la fanno slittare nemmeno sotto sforzo. Disponibile nei diametri 6, 8 e 10mm. Prodotta da Krino.",
+    "paroleChiave": "explosion punta muro punta per muro punta da muro punta calcestruzzo punta cemento punta mattoni punta pietra punta granito punta widia punta rossa punta rotobattente punta a percussione punta edilizia foratura muro tassello trapano",
+    "materiale": "Testa in metallo duro",
+    "dimensioni": "Diametro 6, 8 o 10mm · lunghezza totale 100mm (6mm) o 120mm (8 e 10mm) · gambo con 3 piani antislittamento",
+    "fornitore": "Krino",
+    "scheda": "krino-03109-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-03109-scheda.jpg",
+    "immagini": {
+      "Unica": [
+        "prodotti/krino-03109-foto-1.jpg",
+        "prodotti/krino-03109-foto-2.jpg",
+        "prodotti/krino-03109-foto-3.jpg",
+        "prodotti/krino-03109-foto-4.jpg"
+      ]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
+      { "chiave": "lunghezzaPunta", "etichetta": "Lunghezza", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "031090600100", "finitura": "Unica", "diametroPunta": 6, "lunghezzaPunta": 100 },
+      { "codice": "031090800120", "finitura": "Unica", "diametroPunta": 8, "lunghezzaPunta": 120 },
+      { "codice": "031091000120", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 120 }
+    ],
+    "senzaFinitura": true
   }
 ]
