@@ -14,8 +14,8 @@
       "I clienti la chiamano anche \"punta a lancia\": e' nelle parole chiave, con le",
       "varianti piu' comuni, cosi' la ricerca la trova.",
       "",
-      "La misura sta nell'asse \"diametroPunta\" e non in \"diametro\", per non creare un",
-      "filtro Diametro negli Utensili senza che il cliente lo abbia deciso.",
+      "Diametro e lunghezza stanno negli assi \"diametroPunta\" e \"lunghezzaPunta\", non in",
+      "\"diametro\" e \"lunghezza\", per non creare filtri negli Utensili senza che il cliente lo decida.",
       "",
       "Foto: la punta dalla prima pagina della scheda Krino (il sito non e'",
       "raggiungibile), messa in diagonale su bianco. Scheda: solo la prima pagina, le",
@@ -32,18 +32,19 @@
       "Unica": ["prodotti/krino-03140-punta.jpg"]
     },
     "assi": [
-      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" }
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
+      { "chiave": "lunghezzaPunta", "etichetta": "Lunghezza", "suffisso": " mm" }
     ],
     "varianti": [
-      { "codice": "031400300", "finitura": "Unica", "diametroPunta": 3 },
-      { "codice": "031400400", "finitura": "Unica", "diametroPunta": 4 },
-      { "codice": "031400500", "finitura": "Unica", "diametroPunta": 5 },
-      { "codice": "031400600", "finitura": "Unica", "diametroPunta": 6 },
-      { "codice": "031400700", "finitura": "Unica", "diametroPunta": 7 },
-      { "codice": "031400800", "finitura": "Unica", "diametroPunta": 8 },
-      { "codice": "031400900", "finitura": "Unica", "diametroPunta": 9 },
-      { "codice": "031401000", "finitura": "Unica", "diametroPunta": 10 },
-      { "codice": "031401200", "finitura": "Unica", "diametroPunta": 12 }
+      { "codice": "031400300", "finitura": "Unica", "diametroPunta": 3, "lunghezzaPunta": 58 },
+      { "codice": "031400400", "finitura": "Unica", "diametroPunta": 4, "lunghezzaPunta": 58 },
+      { "codice": "031400500", "finitura": "Unica", "diametroPunta": 5, "lunghezzaPunta": 58 },
+      { "codice": "031400600", "finitura": "Unica", "diametroPunta": 6, "lunghezzaPunta": 58 },
+      { "codice": "031400700", "finitura": "Unica", "diametroPunta": 7, "lunghezzaPunta": 78 },
+      { "codice": "031400800", "finitura": "Unica", "diametroPunta": 8, "lunghezzaPunta": 78 },
+      { "codice": "031400900", "finitura": "Unica", "diametroPunta": 9, "lunghezzaPunta": 98 },
+      { "codice": "031401000", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 98 },
+      { "codice": "031401200", "finitura": "Unica", "diametroPunta": 12, "lunghezzaPunta": 98 }
     ],
     "senzaFinitura": true
   }
