@@ -17,8 +17,8 @@
       "Diametro e lunghezza stanno negli assi \"diametroPunta\" e \"lunghezzaPunta\", non in",
       "\"diametro\" e \"lunghezza\", per non creare filtri negli Utensili senza che il cliente lo decida.",
       "",
-      "Foto: la punta dalla prima pagina della scheda Krino (il sito non e'",
-      "raggiungibile), messa in diagonale su bianco. Scheda: solo la prima pagina, le",
+      "Foto: le quattro del sito Krino (cdn.shopify.com), con la nostra filigrana.",
+      "Scheda: solo la prima pagina, le",
       "altre sono tabelle generiche del catalogo Krino."
     ],
     "descrizione": "Punta a lancia per forare vetro e piastrelle in ceramica senza crepe né rotture, grazie alla geometria della testa e alla durezza della punta (HRA 90). Si monta sul trapano elettrico e lavora a sola rotazione, mai a percussione: si usa alla velocità più bassa possibile, raffreddando con acqua o trementina, e nei vetri più duri va riaffilata spesso. Disponibile da 3 a 12mm di diametro. Prodotta da Krino.",
@@ -29,7 +29,12 @@
     "scheda": "krino-03140-scheda-tecnica.pdf",
     "anteprimaScheda": "schede/krino-03140-scheda.jpg",
     "immagini": {
-      "Unica": ["prodotti/krino-03140-punta.jpg"]
+      "Unica": [
+        "prodotti/krino-03140-foto-1.jpg",
+        "prodotti/krino-03140-foto-2.jpg",
+        "prodotti/krino-03140-foto-3.jpg",
+        "prodotti/krino-03140-foto-4.jpg"
+      ]
     },
     "assi": [
       { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
