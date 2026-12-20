@@ -43,6 +43,9 @@
       { "id": "siliconi-sigillanti", "nome": "Siliconi e sigillanti" },
       { "id": "tasselli", "nome": "Tasselli" },
       { "id": "nastri-biadesivi", "nome": "Nastri biadesivi" }
+    ],
+    "11": [
+      { "id": "punte-inserti", "nome": "Punte e inserti" }
     ]
   },
   "altreSottocategorie": [],
@@ -67,6 +70,7 @@
     "Häfele": "hafele-logo.png",
     "HOPPE": "../hoppe-logo.png",
     "Inoxdesign": "inoxdesign-logo.png",
+    "Krino": "krino-logo.png",
     "MAB": "mab-logo.png",
     "Meroni": "meroni-logo.png",
     "Mital": "mital-logo.png",
