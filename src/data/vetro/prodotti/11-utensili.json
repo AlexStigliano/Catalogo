@@ -52,5 +52,51 @@
       { "codice": "031401200", "finitura": "Unica", "diametroPunta": 12, "lunghezzaPunta": 98 }
     ],
     "senzaFinitura": true
+  },
+  {
+    "id": 136,
+    "categoria": "11",
+    "sottocategoria": "punte-inserti",
+    "nome": "Punta per grès porcellanato Gresmaster",
+    "note": [
+      "Krino art. 03043, dalla pagina krino.it/products/03043-punta-gresmaster e dalla scheda",
+      "prodotto Krino. Messe tutte e 5 le misure del sito e della scheda (4, 5, 6, 8 e 10mm).",
+      "Lunghezza: nei tasti c'e' la lunghezza totale (l della scheda: 85, 85, 100, 125, 150mm);",
+      "il sito Krino chiama \"lunghezza\" la parte elicoidale (L: 50, 50, 65, 75, 90mm), che sta",
+      "nelle dimensioni. Testa in metallo duro (MD) saldata, gambo cilindrico, DIN 8039 ISO 5468.",
+      "",
+      "Assi \"diametroPunta\" e \"lunghezzaPunta\" come la punta a lancia, per non creare filtri.",
+      "",
+      "Foto: le quattro del sito Krino, con la nostra filigrana, in diagonale per prima come",
+      "nella punta a lancia. Scheda: le prime due pagine, le altre sono le confezioni assortite",
+      "e le tabelle generiche del catalogo Krino."
+    ],
+    "descrizione": "Punta elicoidale per forare grès porcellanato, grès smaltato, piastrelle, marmo, granito e pietra. La testa in metallo duro ha un'affilatura asimmetrica a più facce: incide subito la superficie senza scivolare e lascia un foro tondo e liscio. Si usa a secco, a sola rotazione e mai a percussione, a bassa velocità (circa 500 giri/min fino a 6mm, 400 da 8 a 10mm): va bene anche con l'avvitatore a batteria. Per durare di più va usata solo sulla piastrella, poi nel muro si prosegue con una punta da calcestruzzo. Disponibile da 4 a 10mm di diametro. Prodotta da Krino.",
+    "paroleChiave": "gresmaster gres master punta per gres punta gres porcellanato punta per piastrelle punta per marmo punta per granito punta per pietra punta metallo duro widia foratura gres piastrella trapano avvitatore",
+    "materiale": "Testa in metallo duro",
+    "dimensioni": "Diametro da 4 a 10mm · lunghezza totale da 85 a 150mm, parte elicoidale da 50 a 90mm secondo il diametro · gambo cilindrico",
+    "fornitore": "Krino",
+    "scheda": "krino-03043-scheda-tecnica.pdf",
+    "anteprimaScheda": "schede/krino-03043-scheda.jpg",
+    "immagini": {
+      "Unica": [
+        "prodotti/krino-03043-foto-2.jpg",
+        "prodotti/krino-03043-foto-3.jpg",
+        "prodotti/krino-03043-foto-4.jpg",
+        "prodotti/krino-03043-foto-1.jpg"
+      ]
+    },
+    "assi": [
+      { "chiave": "diametroPunta", "etichetta": "Diametro", "suffisso": " mm" },
+      { "chiave": "lunghezzaPunta", "etichetta": "Lunghezza", "suffisso": " mm" }
+    ],
+    "varianti": [
+      { "codice": "030430400", "finitura": "Unica", "diametroPunta": 4, "lunghezzaPunta": 85 },
+      { "codice": "030430500", "finitura": "Unica", "diametroPunta": 5, "lunghezzaPunta": 85 },
+      { "codice": "030430600", "finitura": "Unica", "diametroPunta": 6, "lunghezzaPunta": 100 },
+      { "codice": "030430800", "finitura": "Unica", "diametroPunta": 8, "lunghezzaPunta": 125 },
+      { "codice": "030431000", "finitura": "Unica", "diametroPunta": 10, "lunghezzaPunta": 150 }
+    ],
+    "senzaFinitura": true
   }
 ]
