@@ -50,6 +50,7 @@
   },
   "altreSottocategorie": [],
   "filtri": [
+    { "chiave": "supporti", "etichetta": "Supporto da forare", "tutti": "Tutti i supporti", "plurale": "supporti" },
     { "chiave": "diametro", "etichetta": "Diametro", "tutti": "Tutti i diametri", "plurale": "diametri", "suffisso": " mm" },
     { "chiave": "lunghezza", "etichetta": "Lunghezza", "tutti": "Tutte le lunghezze", "plurale": "lunghezze", "suffisso": " mm" },
     { "chiave": "interasse", "etichetta": "Interasse", "tutti": "Tutti gli interassi", "plurale": "interassi", "suffisso": " mm" },

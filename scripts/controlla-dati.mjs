@@ -28,7 +28,7 @@ const cartellaFile = 'src/assets/vetro';
 // ignorerebbe senza dire niente, quindi si ferma la build.
 const CAMPI_PRODOTTO = new Set([
   'id', 'categoria', 'sottocategoria', 'nome', 'note', 'descrizione', 'paroleChiave',
-  'materiale', 'materiali', 'diametro', 'dimensioni', 'spessoriVetro', 'fornitore',
+  'materiale', 'materiali', 'diametro', 'dimensioni', 'spessoriVetro', 'supporti', 'fornitore',
   'scheda', 'anteprimaScheda', 'istruzioni', 'rapporto', 'video', 'immagini',
   'caratteristiche', 'assi', 'varianti', 'essenziali', 'facoltativi', 'senzaFinitura',
 ]);
