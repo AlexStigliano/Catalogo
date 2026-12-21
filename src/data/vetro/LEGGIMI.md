@@ -87,6 +87,7 @@ scritto male, che l'interfaccia ignorerebbe senza dire niente.
 | `diametro` | Per il filtro "Diametro" degli attacchi puntuali: `"Ø52mm"`. |
 | `dimensioni` | Il riquadro "Misure" della pagina prodotto, testo libero. |
 | `spessoriVetro` | Per il filtro "Spessore vetro": `["8+8", "10+10"]`. |
+| `supporti` | Per le punte, il filtro "Supporto da forare". Usa sempre queste diciture: `"Vetro"`, `"Piastrelle e ceramica"`, `"Grès porcellanato"`, `"Marmo"`, `"Granito e pietra"`, `"Calcestruzzo"`, `"Muro e mattoni"`, `"Metallo e inox"`. |
 | `fornitore` | Nome del fornitore, esattamente come in `catalogo.json` → `fornitori`: il logo arriva da lì. |
 | `scheda` | PDF della scheda tecnica. `null` = tasto "Scheda tecnica *in arrivo*", spento. Se il campo manca, il tasto non compare. |
 | `anteprimaScheda` | Immagine della scheda mostrata nel visore quando si preme "Scheda tecnica". Obbligatoria se c'è `scheda`. |
