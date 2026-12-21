@@ -658,8 +658,9 @@ function ProductCatalog({ products }) {
                   test={(p, o) => materialiDi(p).includes(o)} tutti="Tutti i materiali" plurale="materiali" />
                 <Gruppo {...tendina} etichetta="Produttore" campo="prod" opzioni={prods} scelte={prod} set={setProd}
                   test={(p, o) => p.fornitore === o} tutti="Tutti i produttori" plurale="produttori" />
-                <Gruppo {...tendina} etichetta="Finitura" campo="fin" opzioni={fins} scelte={fin} set={setFin}
-                  test={(p, o) => !p.senzaFinitura && p.varianti.some(v => v.finitura === o)} tutti="Tutte le finiture" plurale="finiture" />
+                {/* Senza finiture da scegliere (es. le punte degli Utensili) la tendina sarebbe vuota. */}
+                {fins.length > 0 && <Gruppo {...tendina} etichetta="Finitura" campo="fin" opzioni={fins} scelte={fin} set={setFin}
+                  test={(p, o) => !p.senzaFinitura && p.varianti.some(v => v.finitura === o)} tutti="Tutte le finiture" plurale="finiture" />}
                 {filtriMisura.map(f => (
                   <Gruppo {...tendina} key={f.chiave} etichetta={f.etichetta} campo={f.chiave} opzioni={f.opzioni}
                     scelte={misure[f.chiave] || []} set={setMisura(f.chiave)}
