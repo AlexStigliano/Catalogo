@@ -21,9 +21,14 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Ferramenta Stigliano — Catalogo Vetro" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <!-- Logo nella scheda del browser. Prima i PNG grandi, che servono agli
+         schermi dei telefoni; il .ico resta per i browser vecchi. Safari tiene
+         in memoria le icone a lungo: se il logo cambia, cambia anche il nome
+         dei file. -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/icona-scheda-192.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icona-scheda-96.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icona-scheda-32.png" />
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />
     <!-- Icona per la schermata home: marchio + "Catalogo Vetro" su due righe,
          cosi' si distingue dall'app del catalogo generale. -->
     <link rel="apple-touch-icon" href="/apple-touch-icon-vetro.png" />
